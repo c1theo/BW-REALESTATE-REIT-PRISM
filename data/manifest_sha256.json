@@ -1,0 +1,78 @@
+{
+  "FRED_AAA.csv": {
+    "bytes": 20822,
+    "sha256": "0496eb93dd282998a7cea7bc83f143f99e74397703b6f774f7c6294190ef1dd4"
+  },
+  "FRED_BAA.csv": {
+    "bytes": 20901,
+    "sha256": "fbc4eed17b66f32488122be12b3622a486f31300f9d55ea4a1269134a94fb5b6"
+  },
+  "FRED_CPIAUCSL.csv": {
+    "bytes": 17801,
+    "sha256": "4e5106a77e46ea483177288858343ee0d4d121dad1db846e6176d6ea50659080"
+  },
+  "FRED_CSUSHPINSA.csv": {
+    "bytes": 8935,
+    "sha256": "1b320d8d863e3d6d79ca6584ce9b44a2fb497cb60697d9d82691a9c6534fe60b"
+  },
+  "FRED_FEDFUNDS.csv": {
+    "bytes": 13991,
+    "sha256": "7e5e2231b51b81124cf04ec3b8bb9c0fa789fa61a18d0de72560683ab8c02849"
+  },
+  "FRED_GS10.csv": {
+    "bytes": 14238,
+    "sha256": "8c689104d326b3d239b5cfd4af2c6e6843aee6f8cb50d9476447a0adeaf8157a"
+  },
+  "FRED_HOUST.csv": {
+    "bytes": 12969,
+    "sha256": "343e702fee5170d4b50df60796d3d4effdf0693a35902752f3f261a985760a19"
+  },
+  "FRED_MORTGAGE30US.csv": {
+    "bytes": 47139,
+    "sha256": "2b4187103dd343ad909e6cfa2585edd4e78098917d5c732697952d1ff6f12db6"
+  },
+  "FRED_PERMIT.csv": {
+    "bytes": 12745,
+    "sha256": "a7d1052f0e974acc86a258a9116f5bc9f8b9034724fcad41952decb247e90f3c"
+  },
+  "FRED_TB3MS.csv": {
+    "bytes": 17897,
+    "sha256": "276cea746442ecdea400333337901c0c566676a3b8e1626db2f6700ab2932f91"
+  },
+  "FRED_UNRATE.csv": {
+    "bytes": 14241,
+    "sha256": "2e01edb288c3e74a52da35706133d763ec6b488b56d5edb51a0ef57fa01e7754"
+  },
+  "FRED_VIXCLS.csv": {
+    "bytes": 162445,
+    "sha256": "cf6bc2f85bd2bf7c72de47be5fd9f2a4086eebcb7ce49256d1fcb4707de0dd21"
+  },
+  "WS_SPP_csv_col.zip": {
+    "bytes": 136260,
+    "sha256": "bfeb3b903451f6100c9155b8c4d807603788adb41c187d7eb1515eafce38eff9"
+  },
+  "yf_IYR.csv": {
+    "bytes": 597251,
+    "sha256": "0210ebbaaa4daf9169723a375292e11731eade51b07035543463902f80fa9774"
+  },
+  "yf_VFINX.csv": {
+    "bytes": 786041,
+    "sha256": "895dae84ec0ec208453e0a25aae50345120d5d7d01f3a778b216eeac01b8aa01"
+  },
+  "yf_VFISX.csv": {
+    "bytes": 740806,
+    "sha256": "4535bb73c0e8b87c28488966947d3dff739ff369c2dce82781fe0b6cddca3810"
+  },
+  "yf_VGSIX.csv": {
+    "bytes": 655054,
+    "sha256": "c134601549510d50a0e44d861c459965e9a45fdb7d61ab81c802d75da3876228"
+  },
+  "yf_VNQ.csv": {
+    "bytes": 495931,
+    "sha256": "0153fa86e5310d0527605fa50212d4085876ed6e96ac8c0465c34117881306d2"
+  },
+  "yf_VUSTX.csv": {
+    "bytes": 791036,
+    "sha256": "09760c17e4c44d1cf07ca248c238fd7a61b39af90a688b58e2ba13ef18ab8802"
+  }
+}

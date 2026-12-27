@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use BW-REALESTATE-REIT-PRISM, please cite this preprint."
+title: "BW-REALESTATE-REIT-PRISM: 35-Year Zero-Leakage Commercial and Residential Real Estate, Mortgage-Spread Cycle, Housing-Crash Forewarning, and Listed-REIT Multi-Asset Allocation Benchmark (1991-2025)"
+authors:
+  - family-names: Aslam
+    given-names: Deen
+    affiliation: "BespokeWorks AI Ltd"
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd"
+date-released: 2026-12-27
+license: MIT
+url: "https://github.com/c1theo/BW-REALESTATE-REIT-PRISM"
